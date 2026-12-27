@@ -17,9 +17,9 @@ Founded in 2005, the club has nurtured members who have won competitions and bee
 
 ---
 
-## Advisors & Officers
+## Meet the Team
 
-- [Meet Our Advisors & Officers](team.html)
+- [Meet the Team](team.html)
 
 ---
 

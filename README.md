@@ -10,7 +10,7 @@
 6. 改顏色：只改 `EDIT_THEME.css` 冒號後面的值。
 7. 改社課時間、教室與停課安排：編輯 `CLASS_SCHEDULE.md`。入口頁只放連結，完整資訊顯示於 `classes.html`。
 
-8. 改指導老師與幹部：編輯 `TEAM.md`，完整介紹顯示於 `team.html`，入口連結放在 `ABOUT.md`。人物照片放在 `images/`；老師的原始師資 PDF 含個人資料，僅使用獨立取出的照片，不要上傳原檔。
+8. 改「認識團隊」：編輯 `TEAM.md`（分組用 `##`，人物用 `###`），完整介紹顯示於 `team.html`，入口連結放在 `ABOUT.md`。人物照片放在 `images/`；老師的原始師資 PDF 含個人資料，僅使用獨立取出的照片，不要上傳原檔。
 
 ## 近期與過往活動
 
@@ -30,9 +30,9 @@
 
 ## 英文版
 
-英文入口為 `/en/`，認識我們、社課時間及指導老師與幹部分別在 `/en/about.html`、`/en/classes.html`、`/en/team.html`。這四頁頂端可以切換至對應的中英文頁面，純網址 `/` 維持中文入口頁，不依瀏覽器語言自動轉址。
+英文入口為 `/en/`，認識我們、社課時間及「認識團隊」分別在 `/en/about.html`、`/en/classes.html`、`/en/team.html`。這四頁頂端可以切換至對應的中英文頁面，純網址 `/` 維持中文入口頁，不依瀏覽器語言自動轉址。
 
-英文文字放在 `en/EDIT_CONTENT.md`、`en/ABOUT.md`、`en/CLASS_SCHEDULE.md`、`en/TEAM.md`，格式和中文 Markdown 相同。更新社團介紹、社課或幹部資料時，請同步更新對應英文檔；圖片、樣式與顯示程式共用原檔。
+英文文字放在 `en/EDIT_CONTENT.md`、`en/ABOUT.md`、`en/CLASS_SCHEDULE.md`、`en/TEAM.md`，格式和中文 Markdown 相同。更新社團介紹、社課或團隊資料時，請同步更新對應英文檔；圖片、樣式與顯示程式共用原檔。
 
 活動頁維持中文。中英文入口的活動連結都由根目錄的 `EDIT_CONTENT.md` 讀取，到期日與歸檔共用同一套規則，無須在英文檔重複維護。請保留英文入口的 `Upcoming Events` 區塊標題，並將活動連結加在中文原檔的「近期活動」區塊。
 

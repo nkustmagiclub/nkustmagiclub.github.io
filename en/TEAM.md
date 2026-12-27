@@ -33,7 +33,7 @@ He helped promote a two-minute stage magic exchange competition, giving newcomer
 
 MT Yang designed the main visuals for the club’s 8th through 16th annual showcases and helped plan the club’s RE-ACT series. A graphic designer at Ferret Studio, she creates magic show posters, visual identities for events, books and playing cards.
 
-Her work includes cover designs for The Magician's Magic (《魔術師的魔術》) book series and illustrations for its second volume. She has also contributed to Korean magician Lukas's A Trip To The Moon poster, the main visual for the OMG Magic Convention's 《金牌魔術腦》, and Lai Po-cheng's FANtast playing cards.
+For the Traditional Chinese edition of Our Magic (《魔術師的魔術》), she designed the cover of the first volume, The Art and Theory in Magic, and both the cover and illustrations for the second volume, The Practice of Magic. She has also contributed to Korean magician Lukas's A Trip To The Moon poster, the main visual for the OMG Magic Convention's 《金牌魔術腦》, and Lai Po-cheng's FANtast playing cards.
 
 ![MT Yang](../images/team/mt-yang.webp)
 
@@ -43,6 +43,6 @@ Chen Che-da helped organize NKUST Magic Club’s showcases, RE-ACT Magic Exchang
 
 The founder of Hate My Hat Magic, Chen teaches, performs and publishes books on magic. He placed second in the 2022 TMA × Unicorn Supernova talent competition.
 
-He published The Magician's Magic (《魔術師的魔術》) book series and wrote annotations for its second volume, 《魔術師的魔術：談魔術實作》. The series features a foreword and recommendation by internationally renowned magician Lu Chen (劉謙).
+Chen published both volumes of the Traditional Chinese edition of Our Magic (《魔術師的魔術》). The first volume is The Art and Theory in Magic (《魔術師的魔術：談魔術藝術及其理論》). He also annotated the second volume, The Practice of Magic (《魔術師的魔術：談魔術實作》). The series features a foreword and recommendation by internationally renowned magician Lu Chen (劉謙).
 
 ![Chen Che-da](../images/team/chen-che-da.webp)

@@ -17,6 +17,14 @@ Classes pause during midterm and final exam weeks, and during the week immediate
 
 ---
 
-## Calendar
+## Class Dates
 
-The Fall 2026 class calendar will be added once it is announced.
+Tue, Sep 29 · Open class
+
+Tue, Oct 6, 13 and 20
+
+Tue, Nov 10, 17 and 24
+
+Tue, Dec 1, 8 and 15
+
+Thu, Dec 24 · 19:00–21:00 · Class and Christmas celebration

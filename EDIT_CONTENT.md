@@ -37,7 +37,6 @@
 - [《阿本洛特》活動介紹頁面](16th/) <!-- until:2026-10-17 -->
 - [10/17（六）國際魔術晚會《阿本洛特》報名](https://forms.gle/djtMv83iiyGjRZ8K8) <!-- until:2026-10-17 -->
 - [09/09（三）－09/16（三）《魔術社街魔行動》現場紀錄](street-magic.html#event-records) <!-- until:2026-09-16 -->
-- [11/08（日）12:30 集合｜《阿本洛特》慶功宴](https://www.instagram.com/nkust_magiclub/p/DfeCXlekaDa/) <!-- until:2026-11-08 -->
 - [11/21（六）17:50 集合｜社遊・輔大魔術社第 40 屆魔幻之夜](https://www.instagram.com/nkust_magiclub/p/DgC7RLLkyeW/) <!-- until:2026-11-21 -->
 - [12/04（五）、12/07（一）至 12/11（五）中午｜街頭魔術](street-magic.html) <!-- until:2026-12-11 -->
 - [12/24（四）19:00–21:00｜聖誕活動](classes.html) <!-- until:2026-12-24 -->
